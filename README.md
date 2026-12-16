@@ -34,14 +34,14 @@ Optional `&lvl=N` picks the level, and `&k=N` (near only) sets how many screws b
 |---|---|---|
 | `win` | level 4 | Clean solve, "Only 1% can save her!", celebration, end card |
 | `lose` | level 7 | Careless taps fill the tube, "FAIL!", end card "Can you do better?" |
-| `near` | level 7, k=6 | Perfect play until ~94%, then the tube fills: "SO CLOSE!", end card "Can you finish it?" |
+| `near` | level 3, k=5 | Perfect play until ~89%, then the tube fills: "SO CLOSE!", end card "Can you finish it?" |
 
 Record a video (720x1280, 30 fps, needs Playwright and ffmpeg):
 
 ```bash
 node scripts/record-hook.js win 40 4
 node scripts/record-hook.js lose 30 7
-node scripts/record-hook.js near 45 7 6
+node scripts/record-hook.js near 40 3 5
 ```
 
 Videos, storyboard, ad script and store art are in [marketing/](marketing/).

@@ -280,7 +280,7 @@ setInterval(()=>{if(!SV.mus||!AC||AC.state!=='running'||document.hidden){mT=0;re
 function loosen(p){
   p.cnt--;
   if(p.cnt<=0){if(D3)D3.cheer();p.st='fall';S.brk=1;p.vx=(Math.random()-.5)*90;p.vy=-50;if(Math.abs(p.av)<.5)p.av=(Math.random()-.5)*3;snd('fall')}
-  else if(p.cnt===1){const h=p.holes.find(h=>h.c),[x,y]=hp(p,h);p.st='swing';p.pt=h.t;p.px=x;p.py=y;p.av=0}
+  else if(p.cnt===1){const h=p.holes.find(h=>h.c),[x,y]=hp(p,h);p.st='swing';p.pt=h.t;p.px=x;p.py=y;p.av=0;if(Math.abs(Math.cos(p.a))<.05)p.a+=p.x<180?-.06:.06}
 }
 function tap(x,y){
   if(S.st!=='play')return;
@@ -967,7 +967,7 @@ function drawHand(){const x=HK.x,y=HK.y,c=ctx;
   c.lineTo(27,46);c.quadraticCurveTo(27,60,12,60);c.lineTo(2,60);c.quadraticCurveTo(-10,58,-14,44);c.lineTo(-19,34);c.quadraticCurveTo(-21,28,-15,27);c.lineTo(-5,34);c.closePath();c.fill();c.shadowColor='transparent';c.stroke();
   c.beginPath();c.moveTo(5,22);c.lineTo(5,32);c.moveTo(14,24);c.lineTo(14,33);c.moveTo(21,28);c.lineTo(21,35);c.stroke();c.restore()}
 function hookBoot(){st.classList.add('hook');$('ld').classList.add('hide');HOME=false;played=true;
-  const L=+QS.get('lvl')||({win:4,lose:7,near:5}[HOOK]||4);start(L);hideOv();caption(CAPS[HOOK==='near'?'near':HOOK==='lose'?'lose':'win'][0],false)}
+  const L=+QS.get('lvl')||({win:4,lose:7,near:3}[HOOK]||4);start(L);hideOv();caption(CAPS[HOOK==='near'?'near':HOOK==='lose'?'lose':'win'][0],false)}
 const tick=dt=>{if(!PAUSED){timers(dt);hookTick(dt);update(dt)}draw()};
 window.__frame=n=>{for(let i=0;i<n;i++)tick(1/30)};
 function loop(ts){const dt=Math.min(.033,(ts-last)/1000||0);last=ts;tick(dt);requestAnimationFrame(loop)}
