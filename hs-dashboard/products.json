@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "No Ads",
+    "description": "Remove interstitial ads forever",
+    "beans_cost": 99,
+    "consumable": false,
+    "rewards": {
+      "no_ads": 1
+    }
+  },
+  {
+    "id": 2,
+    "name": "Booster Pack S",
+    "description": "5 Clear + 5 Shuffle",
+    "beans_cost": 10,
+    "rewards": {
+      "clear": 5,
+      "shuffle": 5
+    }
+  },
+  {
+    "id": 3,
+    "name": "Booster Pack L",
+    "description": "20 Clear + 20 Shuffle",
+    "beans_cost": 30,
+    "rewards": {
+      "clear": 20,
+      "shuffle": 20
+    }
+  }
+]

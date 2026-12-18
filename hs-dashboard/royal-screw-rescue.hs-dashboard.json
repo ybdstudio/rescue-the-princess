@@ -1,0 +1,182 @@
+{
+  "iaa_config": {
+    "placements": [
+      {
+        "label": "rw_continue",
+        "ads": [
+          {
+            "id": "ad_TODO_rw_continue",
+            "config": {
+              "cooldown": 30
+            }
+          }
+        ]
+      },
+      {
+        "label": "rw_unlock_slot",
+        "ads": [
+          {
+            "id": "ad_TODO_rw_unlock_slot",
+            "config": {
+              "cooldown": 30
+            }
+          }
+        ]
+      },
+      {
+        "label": "rw_win_x2",
+        "ads": [
+          {
+            "id": "ad_TODO_rw_win_x2",
+            "config": {
+              "cooldown": 30
+            }
+          }
+        ]
+      },
+      {
+        "label": "rw_get_clear",
+        "ads": [
+          {
+            "id": "ad_TODO_rw_get_clear",
+            "config": {
+              "cooldown": 30
+            }
+          }
+        ]
+      },
+      {
+        "label": "rw_get_shuffle",
+        "ads": [
+          {
+            "id": "ad_TODO_rw_get_shuffle",
+            "config": {
+              "cooldown": 30
+            }
+          }
+        ]
+      },
+      {
+        "label": "in_next_level",
+        "ads": [
+          {
+            "id": "ad_TODO_in_next_level",
+            "config": {
+              "cooldown": 33
+            }
+          }
+        ]
+      },
+      {
+        "label": "in_retry_level",
+        "ads": [
+          {
+            "id": "ad_TODO_in_retry_level",
+            "config": {
+              "cooldown": 33
+            }
+          }
+        ]
+      },
+      {
+        "label": "in_restart",
+        "ads": [
+          {
+            "id": "ad_TODO_in_restart",
+            "config": {
+              "cooldown": 33
+            }
+          }
+        ]
+      },
+      {
+        "label": "in_home",
+        "ads": [
+          {
+            "id": "ad_TODO_in_home",
+            "config": {
+              "cooldown": 33
+            }
+          }
+        ]
+      },
+      {
+        "label": "in_mid_break",
+        "ads": [
+          {
+            "id": "ad_TODO_in_mid_break",
+            "config": {
+              "cooldown": 33
+            }
+          }
+        ]
+      }
+    ],
+    "rewards": {
+      "rw_get_clear": {
+        "clear": 1
+      },
+      "rw_get_shuffle": {
+        "shuffle": 1
+      },
+      "share": {
+        "clear": 1,
+        "$limit": "daily"
+      },
+      "tiktok_profile": {
+        "clear": 2,
+        "shuffle": 2
+      },
+      "tiktok_shortcut": {
+        "clear": 2,
+        "shuffle": 2
+      }
+    },
+    "items": {
+      "clear": {
+        "category": "booster",
+        "name": "Clear"
+      },
+      "shuffle": {
+        "category": "booster",
+        "name": "Shuffle"
+      },
+      "no_ads": {
+        "category": "permanent",
+        "name": "No Ads"
+      }
+    }
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "No Ads",
+      "description": "Remove interstitial ads forever",
+      "beans_cost": 99,
+      "consumable": false,
+      "rewards": {
+        "no_ads": 1
+      }
+    },
+    {
+      "id": 2,
+      "name": "Booster Pack S",
+      "description": "5 Clear + 5 Shuffle",
+      "beans_cost": 10,
+      "rewards": {
+        "clear": 5,
+        "shuffle": 5
+      }
+    },
+    {
+      "id": 3,
+      "name": "Booster Pack L",
+      "description": "20 Clear + 20 Shuffle",
+      "beans_cost": 30,
+      "rewards": {
+        "clear": 20,
+        "shuffle": 20
+      }
+    }
+  ]
+}
