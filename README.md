@@ -1,4 +1,4 @@
-# Rescue the Princess
+# Royal Screw Rescue
 
 A screw-pin puzzle for phones (9:16). A princess, a prince or a royal pet is locked in a tower window behind bolted steel plates.
 Tap screws to pull them out. They roll down two roofs into one tube, and **3 of the same colour in a row pop**.
@@ -22,7 +22,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
 One-file build, which runs offline and can be uploaded anywhere:
 
 ```bash
-python3 scripts/build-single.py   # writes dist/rescue-the-princess.html
+python3 scripts/build-single.py   # writes dist/royal-screw-rescue.html
 ```
 
 ## Ad hooks (auto-play)

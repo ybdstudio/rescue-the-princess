@@ -1,4 +1,4 @@
-# Rescue the Princess – Kịch bản quảng cáo
+# Royal Screw Rescue – Kịch bản quảng cáo
 
 Định dạng chính: video dọc 9:16 (1080x1920), dài 30 giây và 15 giây. Chữ trên màn hình viết bằng tiếng Anh vì game là tiếng Anh.
 Ảnh minh hoạ từng cảnh nằm trong `storyboard.png` và các file `sb1…sb7.png`, `home.png`, `loading.png` trong thư mục này.
